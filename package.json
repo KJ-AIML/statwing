@@ -1,0 +1,30 @@
+{
+  "name": "statwing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "concurrently": "^9.2.1",
+    "electron": "^40.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "wait-on": "^9.0.3"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^8.47.0",
+    "@babylonjs/loaders": "^8.47.0",
+    "@babylonjs/materials": "^8.47.0",
+    "ammojs-typed": "^1.0.6"
+  }
+}
